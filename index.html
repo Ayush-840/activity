@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground</title>
+    <meta name="description" content="Explore various public APIs including Dog Images, Random Jokes, Random Users, and JSONPlaceholder posts.">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-decoration">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+    
+    <div class="app-container">
+        <header class="header">
+            <h1>API Playground</h1>
+            <p>Exploring the digital frontier through code</p>
+        </header>
+
+        <main class="grid-container">
+            <!-- Dog Finder Section -->
+            <section class="card" id="dog-section">
+                <div class="card-header">
+                    <h2>🐶 Dog Finder</h2>
+                </div>
+                <div class="card-body">
+                    <div class="result-container" id="dog-result">
+                        <div class="placeholder">Click the button for a random dog!</div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-get-dog">Get Dog</button>
+                    <button class="btn btn-secondary" id="btn-copy-dog" disabled>Copy URL</button>
+                </div>
+            </section>
+
+            <!-- Joke Generator Section -->
+            <section class="card" id="joke-section">
+                <div class="card-header">
+                    <h2>😂 Joke Generator</h2>
+                </div>
+                <div class="card-body">
+                    <div class="result-container" id="joke-result">
+                        <div class="placeholder">Need a laugh?</div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-get-joke">Get Joke</button>
+                    <button class="btn btn-secondary" id="btn-next-joke" style="display: none;">Next Joke</button>
+                </div>
+            </section>
+
+            <!-- Random User Profile Section -->
+            <section class="card" id="user-section">
+                <div class="card-header">
+                    <h2>👤 Random User</h2>
+                </div>
+                <div class="card-body">
+                    <div class="result-container user-card" id="user-result">
+                        <div class="placeholder">Who will you meet today?</div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-get-user">Get User</button>
+                </div>
+            </section>
+
+            <!-- JSONExplorer Section -->
+            <section class="card" id="json-section">
+                <div class="card-header">
+                    <h2>📚 JSON Explorer</h2>
+                </div>
+                <div class="card-body">
+                    <div class="controls">
+                        <select id="json-type" class="dropdown">
+                            <option value="posts">Posts</option>
+                            <option value="comments">Comments</option>
+                            <option value="albums">Albums</option>
+                            <option value="photos">Photos</option>
+                        </select>
+                    </div>
+                    <div class="result-container scrollable json-result" id="json-result">
+                        <div class="placeholder">Fetch data from JSONPlaceholder</div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-primary" id="btn-get-json">Fetch Data</button>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="footer">
+            <p>Built as a single-page API playground</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/api/joke/*"
+  to = "https://official-joke-api.appspot.com/:splat"
+  status = 200
+  force = true

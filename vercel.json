@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/joke/:match*",
+      "destination": "https://official-joke-api.appspot.com/:match*"
+    }
+  ]
+}
